@@ -1,0 +1,3 @@
+app_name: Ansible Lab
+environment: classroom
+course_message: "One command. Many servers. Same desired state."
